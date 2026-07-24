@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONPULSE — Entrena hoy, agradécelo mañana</title>
+  <meta name="description" content="Gimnasio con entrenadores certificados, clases ilimitadas y acceso 24/7. Suscríbete al plan mensual sin permanencia y empieza con 7 días gratis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de urgencia -->
+  <div class="topbar" id="topbar">
+    <p>
+      <span class="pulse-dot"></span>
+      Oferta de lanzamiento: <strong>50% en tu primer mes</strong> + matrícula gratis
+      <span class="topbar-timer">Termina en <span id="countdown">--:--:--</span></span>
+    </p>
+  </div>
+
+  <!-- Navegación -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M4 9v6M20 9v6M8.5 12h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        IRON<span>PULSE</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#clases">Clases</a>
+        <a href="#planes">Planes</a>
+        <a href="#testimonios">Resultados</a>
+        <a href="#faq">FAQ</a>
+        <a href="#planes" class="btn btn-primary btn-sm nav-cta">Empezar gratis</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="badge"><span class="pulse-dot"></span> +2.400 socios entrenando ahora mismo</span>
+
+          <h1>
+            Deja de <span class="strike">empezar el lunes</span><br />
+            Empieza <span class="highlight">hoy</span>.
+          </h1>
+
+          <p class="lead">
+            Acceso 24/7, más de 60 clases semanales y un plan de entrenamiento hecho para tu cuerpo.
+            Todo por menos de lo que gastas en café al mes.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#planes" class="btn btn-primary btn-lg">
+              Quiero mis 7 días gratis
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#clases" class="btn btn-ghost btn-lg">Ver las clases</a>
+          </div>
+
+          <ul class="hero-trust">
+            <li>Sin permanencia</li>
+            <li>Cancela cuando quieras</li>
+            <li>Primer mes al 50%</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card hero-card-main">
+            <div class="hero-photo" role="img" aria-label="Persona entrenando con pesas"></div>
+            <div class="hero-card-body">
+              <p class="hero-card-label">Tu progreso medio</p>
+              <p class="hero-card-value">-6,4 kg <span>en 12 semanas</span></p>
+              <div class="bar"><i style="--w: 78%"></i></div>
+            </div>
+          </div>
+
+          <div class="hero-card hero-card-float float-1">
+            <span class="mini-icon">🔥</span>
+            <div>
+              <strong>642 kcal</strong>
+              <small>sesión media HIIT</small>
+            </div>
+          </div>
+
+          <div class="hero-card hero-card-float float-2">
+            <span class="mini-icon">💪</span>
+            <div>
+              <strong>4,9 / 5</strong>
+              <small>1.183 valoraciones</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Métricas -->
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat"><span class="stat-num" data-count="2400" data-suffix="+">0</span><p>Socios activos</p></div>
+          <div class="stat"><span class="stat-num" data-count="60" data-suffix="+">0</span><p>Clases por semana</p></div>
+          <div class="stat"><span class="stat-num" data-count="24" data-suffix="/7">0</span><p>Acceso a la sala</p></div>
+          <div class="stat"><span class="stat-num" data-count="98" data-suffix="%">0</span><p>Renuevan su plan</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Por qué IRONPULSE</span>
+          <h2>Todo lo que necesitas para <span class="highlight">no abandonar</span></h2>
+          <p>El 80% de la gente deja el gimnasio antes del tercer mes. Aquí lo hemos diseñado todo para que tú no seas parte de esa estadística.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <span class="card-icon">🕐</span>
+            <h3>Abierto 24/7</h3>
+            <p>Entrena a las 6 de la mañana o a medianoche. Tu horario manda, no el nuestro. Acceso con huella desde tu primer día.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-icon">📋</span>
+            <h3>Plan personalizado</h3>
+            <p>Un entrenador certificado diseña tu rutina y tu pauta nutricional según tu punto de partida y tu objetivo real.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-icon">🏋️</span>
+            <h3>Equipamiento premium</h3>
+            <p>Technogym, Rogue y zona de peso libre de 400 m². Sin esperas eternas para usar el rack.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-icon">🔥</span>
+            <h3>Clases ilimitadas</h3>
+            <p>HIIT, funcional, spinning, boxeo, yoga y movilidad. Todas incluidas, sin pagar extra por reservar.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-icon">📈</span>
+            <h3>Seguimiento real</h3>
+            <p>Medición de composición corporal cada mes y revisión con tu coach para ajustar el plan a lo que dicen los datos.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-icon">🤝</span>
+            <h3>Comunidad que tira</h3>
+            <p>Retos mensuales, grupos de entreno y una comunidad que se da cuenta cuando faltas. Ahí está la diferencia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASES -->
+    <section class="section section-alt" id="clases">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Horario</span>
+          <h2>Más de 60 clases a la semana, todas <span class="highlight">incluidas</span></h2>
+          <p>Reserva desde la app en dos toques. Si te arrepientes, cancelas sin penalización hasta 2 horas antes.</p>
+        </div>
+
+        <div class="classes reveal">
+          <article class="class-card">
+            <div class="class-img" data-img="hiit"></div>
+            <div class="class-body">
+              <span class="tag tag-hot">Más popular</span>
+              <h3>HIIT Burn</h3>
+              <p>45 min de intervalos de alta intensidad. Quema media de 640 kcal.</p>
+              <span class="class-meta">Lun · Mié · Vie — 07:00 / 19:30</span>
+            </div>
+          </article>
+
+          <article class="class-card">
+            <div class="class-img" data-img="fuerza"></div>
+            <div class="class-body">
+              <span class="tag">Fuerza</span>
+              <h3>Powerlifting</h3>
+              <p>Técnica de sentadilla, banca y peso muerto con coach dedicado.</p>
+              <span class="class-meta">Mar · Jue — 18:00 / 20:00</span>
+            </div>
+          </article>
+
+          <article class="class-card">
+            <div class="class-img" data-img="box"></div>
+            <div class="class-body">
+              <span class="tag">Cardio</span>
+              <h3>Boxeo funcional</h3>
+              <p>Saco, guantes y trabajo de core. Sin contacto, todo el desahogo.</p>
+              <span class="class-meta">Lun a Vie — 20:30</span>
+            </div>
+          </article>
+
+          <article class="class-card">
+            <div class="class-img" data-img="yoga"></div>
+            <div class="class-body">
+              <span class="tag tag-soft">Recuperación</span>
+              <h3>Yoga &amp; movilidad</h3>
+              <p>Para que entrenar duro no te pase factura en las articulaciones.</p>
+              <span class="class-meta">Sáb · Dom — 10:00</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="section" id="planes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Planes</span>
+          <h2>Elige tu plan y <span class="highlight">entrena hoy mismo</span></h2>
+          <p>Sin matrícula, sin permanencia y sin letra pequeña. Los primeros 7 días son gratis en todos los planes.</p>
+        </div>
+
+        <div class="billing-toggle reveal" role="group" aria-label="Periodo de facturación">
+          <button class="billing-btn is-active" data-billing="monthly" aria-pressed="true">Mensual</button>
+          <button class="billing-btn" data-billing="yearly" aria-pressed="false">Anual <span class="save">-20%</span></button>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan-name">Básico</h3>
+            <p class="plan-desc">Para quien solo quiere sala y libertad total de horario.</p>
+            <p class="plan-price">
+              <span class="currency">€</span><span class="amount" data-monthly="24" data-yearly="19">24</span>
+              <span class="period">/mes</span>
+            </p>
+            <p class="plan-note" data-note-monthly="Facturado cada mes" data-note-yearly="Facturado 228 € al año">Facturado cada mes</p>
+            <ul class="plan-features">
+              <li>Acceso a sala 24/7</li>
+              <li>Vestuarios y taquillas</li>
+              <li>App de rutinas básicas</li>
+              <li class="off">Clases dirigidas</li>
+              <li class="off">Plan personalizado</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block">Empezar gratis</a>
+          </article>
+
+          <article class="plan plan-featured reveal">
+            <span class="plan-badge">Recomendado · 8 de cada 10 lo eligen</span>
+            <h3 class="plan-name">Ilimitado</h3>
+            <p class="plan-desc">El plan completo: sala, clases y un coach que te guía cada mes.</p>
+            <p class="plan-price">
+              <span class="old-price" data-monthly="€39" data-yearly="€39">€39</span>
+              <span class="currency">€</span><span class="amount" data-monthly="29" data-yearly="23">29</span>
+              <span class="period">/mes</span>
+            </p>
+            <p class="plan-note" data-note-monthly="Primer mes 14,50 € · cancela cuando quieras" data-note-yearly="Facturado 276 € al año · ahorras 72 €">Primer mes 14,50 € · cancela cuando quieras</p>
+            <ul class="plan-features">
+              <li>Todo lo del plan Básico</li>
+              <li><strong>Clases ilimitadas</strong> sin coste extra</li>
+              <li>Plan de entrenamiento personalizado</li>
+              <li>Medición corporal mensual</li>
+              <li>Invita a un amigo 2 veces al mes</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block">Quiero este plan</a>
+            <p class="plan-guarantee">Garantía 30 días: si no te convence, te devolvemos el mes.</p>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan-name">Élite</h3>
+            <p class="plan-desc">Entrenamiento 1 a 1 y nutrición para objetivos serios.</p>
+            <p class="plan-price">
+              <span class="currency">€</span><span class="amount" data-monthly="59" data-yearly="47">59</span>
+              <span class="period">/mes</span>
+            </p>
+            <p class="plan-note" data-note-monthly="Facturado cada mes" data-note-yearly="Facturado 564 € al año">Facturado cada mes</p>
+            <ul class="plan-features">
+              <li>Todo lo del plan Ilimitado</li>
+              <li>4 sesiones 1 a 1 al mes</li>
+              <li>Plan nutricional del dietista</li>
+              <li>Fisioterapia y recuperación</li>
+              <li>Acceso a sauna y zona wellness</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block">Hablar con un coach</a>
+          </article>
+        </div>
+
+        <p class="plans-footnote reveal">Pago seguro · Cancela online en 1 clic · Sin cargos ocultos</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section section-alt" id="testimonios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Resultados reales</span>
+          <h2>Ellos también dudaban <span class="highlight">antes de empezar</span></h2>
+        </div>
+
+        <div class="grid-3">
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>Llevaba años pagando un gimnasio al que no iba. Aquí me hicieron un plan y en 4 meses bajé 9 kilos. La diferencia es que alguien te espera.</blockquote>
+            <figcaption>
+              <span class="avatar" data-initials="LM"></span>
+              <div><strong>Lucía M.</strong><small>Socia desde hace 1 año</small></div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>Entro a las 6:15 antes del trabajo y nunca hay cola. El plan mensual me sale más barato que mi antiguo gym y tiene el triple de cosas.</blockquote>
+            <figcaption>
+              <span class="avatar" data-initials="DR"></span>
+              <div><strong>Daniel R.</strong><small>Socio desde hace 8 meses</small></div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>Vine por los 7 días gratis pensando que cancelaría. Dos años después sigo aquí y he hecho mi primer medio maratón.</blockquote>
+            <figcaption>
+              <span class="avatar" data-initials="CS"></span>
+              <div><strong>Carmen S.</strong><small>Socia desde hace 2 años</small></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Dudas frecuentes</span>
+          <h2>Lo que todo el mundo pregunta <span class="highlight">antes de apuntarse</span></h2>
+        </div>
+
+        <div class="faq reveal">
+          <details>
+            <summary>¿De verdad puedo cancelar cuando quiera?<span class="chev"></span></summary>
+            <p>Sí. No hay permanencia ni penalización. Cancelas desde la app o la web en un clic y tu plan sigue activo hasta el final del mes ya pagado.</p>
+          </details>
+
+          <details>
+            <summary>¿Qué incluyen los 7 días gratis?<span class="chev"></span></summary>
+            <p>Acceso completo al plan Ilimitado: sala 24/7, todas las clases dirigidas y una sesión de valoración con un entrenador. No pedimos tarjeta para probar.</p>
+          </details>
+
+          <details>
+            <summary>Nunca he pisado un gimnasio, ¿me voy a sentir fuera de lugar?<span class="chev"></span></summary>
+            <p>Es el perfil más común entre nuestros nuevos socios. Tu primera semana incluye una sesión guiada donde un coach te enseña las máquinas y te deja una rutina escrita para empezar sin agobios.</p>
+          </details>
+
+          <details>
+            <summary>¿Hay que pagar matrícula o cuota de inscripción?<span class="chev"></span></summary>
+            <p>No. Durante la promoción de lanzamiento la matrícula es gratuita y el primer mes del plan Ilimitado tiene un 50% de descuento.</p>
+          </details>
+
+          <details>
+            <summary>¿Puedo congelar mi suscripción si me voy de viaje?<span class="chev"></span></summary>
+            <p>Sí, puedes congelarla hasta 2 meses al año sin coste. Se hace desde tu perfil y se reactiva sola en la fecha que elijas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Tu yo de dentro de 3 meses <span class="highlight">ya decidió</span></h2>
+          <p>Empieza con 7 días gratis y el 50% de descuento en tu primer mes. Sin tarjeta, sin permanencia, sin excusas.</p>
+
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" aria-label="Tu correo electrónico" required />
+            <button type="submit" class="btn btn-primary">Reservar mi plaza</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+
+          <p class="cta-small">Quedan <strong>17 plazas</strong> con la oferta de lanzamiento en esta sede.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M4 9v6M20 9v6M8.5 12h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </span>
+          IRON<span>PULSE</span>
+        </a>
+        <p>Av. de los Deportes 42 · Planta baja<br />Abierto 24 horas, los 365 días.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Gimnasio</h4>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#clases">Clases</a>
+        <a href="#planes">Planes y precios</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ayuda</h4>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#">Contacto</a>
+        <a href="#">Cancelar suscripción</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Aviso legal</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 IRONPULSE. Todos los derechos reservados.</p>
+      <p>Hecho para gente que se cansa de empezar de cero.</p>
+    </div>
+  </footer>
+
+  <!-- CTA flotante móvil -->
+  <a href="#planes" class="sticky-cta" id="stickyCta">
+    <span>7 días gratis · desde 24 €/mes</span>
+    <strong>Empezar</strong>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
